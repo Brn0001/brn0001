@@ -1,16 +1,19 @@
-## Hi there 👋
+# Eu sou Brenno Silva
 
-<!--
-**Brn0001/brn0001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Estudante da TI, atualmente no 3º Ano do Ensino Médio
 
-Here are some ideas to get you started:
+📚 Atualmente estudando:
+- Sistema de Segurança Digital
+- Sistemas ERP
+- Redes de Computadores
+- Computação em Nuvem
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Contato:
+<p align="left">
+  <a href="https://instagram.com/brenno13_">
+    <img src="https://skillicons.dev/icons?i=instagram" width="40" height="50" />
+  </a>
+  <a href="https://linkedin.com/in/Brenno Martins">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" height="50" />
+  </a>
+</p>
